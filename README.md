@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Raquel 👋
 
-<!--
-**siruic2004/siruic2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a grad student in data science, and I love making little tools that brighten your day.
 
-Here are some ideas to get you started:
+### [▶ Come play my homepage](https://siruic2004.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Four pixel islands on a blue sea](https://siruic2004.github.io/share.png)](https://siruic2004.github.io)
+
+**Things I've made**
+
+- 🏝️ [My pixel homepage](https://siruic2004.github.io): four islands, four seasons, and the things I love
+- 💌 [Card Studio](https://card-studio.card-studio-ai-worker.workers.dev): tell it who the card is for, and it designs a few for you
+- ✨ More coming soon
