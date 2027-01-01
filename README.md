@@ -1,13 +1,17 @@
-# Hi, I'm Raquel 👋
+<p align="center">
+  <a href="https://raquelchen.com"><img src="https://raquelchen.com/profile/banner.gif" width="100%" alt="Hi, I'm Raquel! A pixel girl in a yellow hat runs through four seasons and collects coins."></a>
+</p>
 
-I'm a grad student in data science, and I love making little tools that brighten your day.
+## Hey, nice to meet you! <img src="https://raquelchen.com/profile/girl.gif" height="44" alt="">
 
-### [▶ Come play my homepage](https://siruic2004.github.io)
+<a href="https://raquelchen.com"><img src="https://raquelchen.com/profile/boat.gif" align="right" width="190" alt="A little boat with a USC flag"></a>
 
-[![Four pixel islands on a blue sea](https://siruic2004.github.io/share.png)](https://siruic2004.github.io)
+*BS @ USC, MS @ UChicago*
 
-**Things I've made**
+I turned my homepage into a tiny pixel game. Come sail around and get to know me!
 
-- 🏝️ [My pixel homepage](https://siruic2004.github.io): four islands, four seasons, and the things I love
-- 💌 [Card Studio](https://card-studio.card-studio-ai-worker.workers.dev): tell it who the card is for, and it designs a few for you
-- ✨ More coming soon
+<a href="https://raquelchen.com"><img src="https://raquelchen.com/profile/start.png" height="44" alt="Press start: visit raquelchen.com"></a>
+
+<img src="https://raquelchen.com/profile/coin.gif" height="16" alt=""> Psst, easter egg: there's a guestbook on the winter island. If you have something to tell me, leave me a note!
+
+*I love meeting new people, so come say hi.* ***Always happy to connect!*** :)
